@@ -227,8 +227,6 @@ export default function Page() {
                 <section className="nu-block" aria-label="Experiência no Nubank">
                   <div className="nu-block-head">
                     <img src="/nubank/nubank-logo.svg" alt="Nubank" className="nu-block-logo" />
-                    <span className="nu-block-divider" aria-hidden="true" />
-                    <img src="/nubank/aec-logo-white.png" alt="AeC" className="nu-block-logo nu-block-logo-aec" />
                   </div>
                   <p className="nu-block-eyebrow">Since Sep 2024 · Indirect contract</p>
                   <h2 className="nu-block-title">Collections Specialist at&nbsp;Nubank</h2>

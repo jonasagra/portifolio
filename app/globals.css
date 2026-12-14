@@ -1012,18 +1012,6 @@ footer {
   filter: brightness(0) invert(1);
 }
 
-.nu-block-logo-aec {
-  filter: none;
-  height: clamp(32px, 5.3vw, 42px);
-}
-
-.nu-block-divider {
-  width: 2px;
-  height: clamp(30px, 5vw, 42px);
-  border-radius: 2px;
-  background: rgba(255, 255, 255, 0.55);
-}
-
 .nu-block-eyebrow {
   margin: 0;
   padding: 0.3rem 0.75rem;
