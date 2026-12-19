@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import "./globals.css";
 
 const description =
-  'Jonas Agra (Corelakes) — estudante de QA e desenvolvedor web de João Pessoa (PB), com foco em JavaScript e React. Collections Specialist no Nubank via AeC e administrador da Minecraft Wiki em português.';
+  'Jonas Agra (Corelakes) — estudante de QA e desenvolvedor web de João Pessoa (PB), com foco em JavaScript e React. Administrador da Minecraft Wiki em português.';
 // Antigo (oculto): 'Jonas Agra — estudante de Engenharia de Software com foco em QA, desenvolvedor web, produtor de música eletrônica e administrador da Minecraft Wiki Brasil (Corelakes).'
 
 export const metadata: Metadata = {

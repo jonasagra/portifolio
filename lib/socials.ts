@@ -46,11 +46,6 @@ export const Socials: Social[] = [
   PersonalSocials.facebook,
 ];
 
-// Links da aba Nubank: só o e-mail (o LinkedIn fica no botão do card)
-export const NubankSocials: Social[] = [
-  Email,
-];
-
 // Links exibidos na aba Minecraft (Corelakes)
 export const MinecraftSocials: Social[] = [
   { name: 'Minecraft Wiki', href: 'https://br.minecraft.wiki/User:Corelakes', icon: CreeperIcon },
