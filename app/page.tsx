@@ -1,21 +1,19 @@
 "use client";
 
 import { useEffect, useRef, useState, type CSSProperties } from "react";
-import { Socials, MinecraftSocials, NubankSocials, LINKEDIN_URL } from "@/lib/socials";
-import { ChevronRight, MapPin, Moon, Sun } from "lucide-react";
+import { Socials, MinecraftSocials } from "@/lib/socials";
+import { MapPin, Moon, Sun } from "lucide-react";
 import { SiReact } from "react-icons/si";
 import { TechMarquee } from "@/components/TechMarquee";
 import { Love } from "@/components/Love";
 import { Porsche911, PorscheName } from "@/components/Porsche911";
 import { minecraftFont } from "./fonts/minecraft";
-import { nubankFont } from "./fonts/nubank";
 import { porscheFont } from "./fonts/porsche";
 
-type TabId = "main" | "minecraft" | "nubank";
+type TabId = "main" | "minecraft";
 
 const TABS: { id: TabId; label: string; icon: (isDark: boolean) => string; pixel?: boolean }[] = [
   { id: "main", label: "Jonas Agra", icon: (isDark) => (isDark ? "/logo_symbol_dark.svg" : "/logo_symbol_light.svg") },
-  { id: "nubank", label: "Nubank", icon: () => "/nubank/nubank-logo.svg" },
   { id: "minecraft", label: "Minecraft", icon: () => "/minecraft/grass-block.png", pixel: true },
 ];
 
@@ -114,7 +112,7 @@ export default function Page() {
   const footerName = activeTab === "minecraft" ? "Corelakes" : "Jonas Agra";
 
   return (
-    <main ref={shellRef} className={`page-shell ${minecraftFont.variable} ${nubankFont.variable} ${porscheFont.variable} ${isDark ? "theme-dark" : "theme-light"} tab-${activeTab}`}>
+    <main ref={shellRef} className={`page-shell ${minecraftFont.variable} ${porscheFont.variable} ${isDark ? "theme-dark" : "theme-light"} tab-${activeTab}`}>
       {isLoading && (
         <div className="loader" role="status" aria-label="Carregando página">
           <div className="loader-mark"><img src={isDark ? "/logo_symbol_dark.svg" : "/logo_symbol_light.svg"} alt="" /></div>
@@ -139,18 +137,6 @@ export default function Page() {
               />
             ))}
           </div>
-        </div>
-      )}
-
-      {activeTab === "nubank" && (
-        <div className="nu-decor" aria-hidden="true">
-          <div className="nu-orb nu-orb-1" />
-          <div className="nu-orb nu-orb-2" />
-          <div className="nu-orb nu-orb-3" />
-          <div className="nu-grid" />
-          <img src="/nubank/nubank-logo.svg" alt="" className="nu-watermark nu-watermark-1" />
-          <img src="/nubank/nubank-logo.svg" alt="" className="nu-watermark nu-watermark-2" />
-          <img src="/nubank/nubank-logo.svg" alt="" className="nu-watermark nu-watermark-3" />
         </div>
       )}
 
@@ -204,42 +190,6 @@ export default function Page() {
                 <div className="social-actions" role="navigation">
                   {MinecraftSocials.map((social) => (
                     <a key={social.name} href={social.href} target="_blank" rel="noopener noreferrer" className="social-link" aria-label={social.name} title={social.name}>
-                      <social.icon className="social-icon" />
-                    </a>
-                  ))}
-                </div>
-              </>
-            )}
-
-            {activeTab === "nubank" && (
-              <>
-                <div className="hero-photo">
-                  <img src={isDark ? "/nubank/photo-dark.webp" : "/nubank/photo-light.webp"} alt="Foto de Jonas Agra com roupa de astronauta roxa" className="hero-image" />
-                </div>
-                <div className={`hero-logo nu-logo ${isLoading ? "logo-loading" : "logo-ready"}`} role="img" aria-label="Jonas Agra" />
-                <div className="badge">
-                  <p className="intro">Collections Specialist @ Nubank</p>
-                </div>
-                <Love variant="nubank" />
-                <div className="separator"></div>
-                <h1 className="hero-title">About Me</h1>
-                <p className="summary">Since September 2024 I&apos;ve been a Collections Specialist at Nubank, outsourced through AeC. Alongside the job, I&apos;m studying Quality Assurance and I keep building things for the web.</p>
-                <section className="nu-block" aria-label="Experiência no Nubank">
-                  <div className="nu-block-head">
-                    <img src="/nubank/nubank-logo.svg" alt="Nubank" className="nu-block-logo" />
-                  </div>
-                  <p className="nu-block-eyebrow">Since Sep 2024 · Indirect contract</p>
-                  <h2 className="nu-block-title">Collections Specialist at&nbsp;Nubank</h2>
-                  <p className="nu-block-text">Outsourced through AeC, working in the collections team of Nubank, a Brazilian digital bank.</p>
-                  <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className="nu-button">
-                    View on LinkedIn
-                    <ChevronRight className="nu-button-icon" aria-hidden="true" />
-                  </a>
-                </section>
-                <div className="separator"></div>
-                <div className="social-actions" role="navigation">
-                  {NubankSocials.map((social) => (
-                    <a key={social.name} href={social.href} target="_blank" rel="noopener noreferrer" className="social-link" aria-label={social.name}>
                       <social.icon className="social-icon" />
                     </a>
                   ))}
